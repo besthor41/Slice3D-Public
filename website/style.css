@@ -1,0 +1,328 @@
+:root {
+	color-scheme: light only;
+}
+
+html, body {
+	background-color: white;
+	color: black;
+}
+
+/* ---------- Üst bar ---------- */
+.div1 {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border: 2px solid black;
+	margin-top: -15px;
+	margin-left: -15px;
+	margin-right: -15px;
+	padding-right: 20px;
+}
+
+.logo {
+	width: 100px;
+	height: 100px;
+	margin-left: 20px;
+}
+
+.ikiside {
+	display: flex;
+	align-items: center;
+	gap: 25px;
+}
+
+.line {
+	width: 45px;
+	height: 20px;
+	transition: transform 0.3s ease;
+	cursor: pointer;
+}
+
+.line:hover {
+	transform: rotate(90deg);
+}
+
+.startusebtn {
+	padding: 12px 28px;
+	font-size: 18px;
+	font-family: "Lucida Console", Monaco, monospace;
+	background-color: black;
+	color: white;
+	border: 2px solid black;
+	border-radius: 10px;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.startusebtn:hover {
+	background-color: white;
+	color: black;
+}
+
+/* ---------- Kayan menü ---------- */
+.kayanmenu {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	background-color: white;
+	border-bottom: 2px solid black;
+	overflow: hidden;
+	max-height: 0;
+	transition: max-height 0.4s ease;
+	z-index: 10;
+}
+
+.kayanmenu.acik {
+	max-height: 300px;
+}
+
+.menuicerik {
+	padding: 10px 20px;
+	font-family: "Lucida Console", Monaco, monospace;
+	font-size: 20px;
+}
+
+.menuicerik p {
+	margin: 0;
+	padding: 10px;
+	cursor: pointer;
+}
+
+.menuicerik p:hover {
+	background-color: #e6e6e6;
+}
+
+/* ---------- Ana yerleşim ---------- */
+.anadiv {
+	display: flex;
+	gap: 15px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.div2 {
+	width: 75%;
+	border: 2px solid black;
+	border-radius: 10px;
+	box-sizing: border-box;
+	margin-top: 15px;
+}
+
+.div2 > * {
+	font-family: arial;
+	padding: 10px;
+}
+
+.div3 {
+	width: 25%;
+	border: 2px solid black;
+	border-radius: 10px;
+	box-sizing: border-box;
+	margin-top: 15px;
+	font-family: "Lucida Console", Monaco, monospace;
+}
+
+.div3 * {
+	font-family: inherit;
+	padding: 10px;
+	font-size: 23px;
+}
+
+.div3 h1 {
+	cursor: pointer;
+}
+
+.div3 h1:hover {
+	background-color: #e6e6e6;
+}
+
+/* ---------- Butonlar ---------- */
+.indirbtn {
+	padding: 12px 28px;
+	margin-left: 10px;
+	font-size: 18px;
+	font-family: "Lucida Console", Monaco, monospace;
+	background-color: black;
+	color: white;
+	border: 2px solid black;
+	border-radius: 10px;
+	cursor: pointer;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.indirbtn:hover {
+	background-color: white;
+	color: black;
+}
+
+.projeliste {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 12px;
+	padding: 10px;
+}
+
+.projeliste .indirbtn {
+	margin-left: 0;
+}
+
+/* ---------- Mesaj kutusu ---------- */
+.mesajarka {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	z-index: 100;
+	align-items: center;
+	justify-content: center;
+}
+
+.mesajarka.acik {
+	display: flex;
+}
+
+.mesajkutu {
+	background-color: white;
+	border: 4px solid red;
+	border-radius: 10px;
+	padding: 25px 35px;
+	text-align: center;
+	font-family: "Lucida Console", Monaco, monospace;
+	font-size: 19px;
+	max-width: 80%;
+}
+
+.mesajkutu .indirbtn {
+	margin-left: 0;
+	background-color: red;
+	border-color: red;
+	font-weight: bold;
+}
+
+.mesajkutu .indirbtn:hover {
+	background-color: white;
+	color: red;
+}
+
+@keyframes titre {
+	0%   { transform: translateX(0); }
+	15%  { transform: translateX(-10px); }
+	30%  { transform: translateX(10px); }
+	45%  { transform: translateX(-8px); }
+	60%  { transform: translateX(8px); }
+	75%  { transform: translateX(-4px); }
+	90%  { transform: translateX(4px); }
+	100% { transform: translateX(0); }
+}
+
+.mesajarka.acik .mesajkutu {
+	animation: titre 0.5s ease;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+	.div3 * {
+		font-size: 18px;
+	}
+}
+
+/* ---------- Mobil ---------- */
+@media (max-width: 768px) {
+
+	.div1 {
+		padding-right: 12px;
+	}
+
+	.logo {
+		width: 60px;
+		height: 60px;
+		margin-left: 12px;
+	}
+
+	.ikiside {
+		gap: 12px;
+	}
+
+	.startusebtn {
+		padding: 8px 12px;
+		font-size: 13px;
+	}
+
+	.line {
+		width: 36px;
+		height: 17px;
+	}
+
+	.menuicerik {
+		font-size: 16px;
+		padding: 5px 10px;
+	}
+
+	/* Menü üstte, içerik altta */
+	.anadiv {
+		flex-direction: column-reverse;
+		gap: 0;
+	}
+
+	.div2,
+	.div3 {
+		width: 100%;
+	}
+
+	.div2 {
+		margin-bottom: 15px;
+	}
+
+	.div2 > * {
+		font-size: 15px;
+	}
+
+	.div3 * {
+		font-size: 16px;
+		padding: 8px;
+	}
+
+	.indirbtn {
+		font-size: 15px;
+		padding: 10px 16px;
+		margin-left: 0;
+	}
+
+	.mesajkutu {
+		max-width: 85%;
+		padding: 20px;
+		font-size: 15px;
+	}
+}
+
+/* ---------- Çok küçük telefonlar ---------- */
+@media (max-width: 400px) {
+	.logo {
+		width: 48px;
+		height: 48px;
+	}
+
+	.startusebtn {
+		padding: 7px 9px;
+		font-size: 12px;
+	}
+
+	.ikiside {
+		gap: 8px;
+	}
+
+	.line {
+		width: 30px;
+	}
+}
+/* Slice3D */
+.logo, .logo { width:auto; height:auto; padding:20px 0; font:bold 26px "Lucida Console", Monaco, monospace; color:#1457c9; }
+.startusebtn, .indirbtn { background-color:#1457c9; border-color:#1457c9; }
+.startusebtn:hover, .indirbtn:hover { color:#1457c9; }

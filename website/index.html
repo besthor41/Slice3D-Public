@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="color-scheme" content="light only">
+		<title>Slice3D</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+<body>
+
+<div class="div1">
+	<span class="logo">Slice3D</span>
+
+	<div class="ikiside">
+		<button class="startusebtn" onclick="startuse()" id="btn1">
+		Kullanmaya Başla
+		</button>
+
+		<img src="3line.png" class="line" onclick="menuAcKapat()">
+	</div>
+
+	<div class="kayanmenu" id="kayanmenu">
+		<div class="menuicerik">
+			<p onclick="startuse()">- Uygulamayı İndir</p>
+			<p onclick="window.location.href='index.html'">- Ana Sayfa</p>
+		</div>
+	</div>
+</div>
+
+<div class="anadiv">
+	<div class="div2" id="icerik">
+		<h2>Slice3D Nedir?</h2>
+		<p>- C# tabanlı hafif bir modelleme uygulamasıdır. Amacı, diğer modelleme araçlarına göre daha fazla performans ve kolaylık sağlamaktır.</p>
+		<p>- Slice3D özel bir projedir.</p>
+		<h2>Slice3D Hakkında</h2>
+		<p>1) Sürümler<br><br>Uygulamanın sürümleri GitHub’daki Releases bölümünden yayınlanır.</p>
+		<p>2) Hata ve Sorun Desteği<br><br>Bir sorunla karşılaşırsanız GitHub üzerinden bildirebilirsiniz.</p>
+	</div>
+
+	<div class="div3">
+		<h1 onclick="bolumGoster(1)">- Genel Anlatım</h1>
+		<h1 onclick="bolumGoster(2)">- Slice3D EULA</h1>
+		<h1 onclick="bolumGoster(3)">- Slice3D Kılavuz</h1>
+		<h1 onclick="bolumGoster(4)">- Hazır Projeler</h1>
+	</div>
+</div>
+
+<div class="mesajarka" id="mesajarka">
+	<div class="mesajkutu">
+		<p id="mesajyazi">Bu işlem şu anda mevcut değil.</p>
+		<button class="indirbtn" onclick="mesajKapat()">Tamam</button>
+	</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
