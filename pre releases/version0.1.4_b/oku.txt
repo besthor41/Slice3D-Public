@@ -1,4 +1,0 @@
-erken erişimdir
-zip dosyası halindedir
-kurulum pakedi gerektirmez
-zip dosyası içinde kurulu hali vardır
